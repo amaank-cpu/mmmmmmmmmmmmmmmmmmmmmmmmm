@@ -1,0 +1,6 @@
+{
+  "name": "Balbharati Std IX",
+  "description": "Complete MSCERT 9th Standard study portal with chapter-wise textual notes across all textbooks, 15 high-priority board questions, and playable YouTube explanation videos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
